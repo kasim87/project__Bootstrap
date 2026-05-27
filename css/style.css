@@ -1,0 +1,19 @@
+body {
+  padding-top: 56px;
+}
+.navbar {
+  min-height: 56px;
+}
+.carousel-hero .carousel-item img {
+  width: 100%;
+  display: block;
+  object-fit: cover;
+  height: clamp(220px, 48vh, 520px);
+}
+.carousel-hero .text-shadow {
+  text-shadow: 0 0 10px #000;
+}
+img {
+  max-width: 100%;
+  height: auto;
+}
